@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/meeting-minutes-banner.svg" alt="Meeting Minutes" width="100%" />
+  <img src="assets/project-house-research-hero.webp" alt="Meeting Minutes" width="100%" />
 </p>
 
 # meeting-minutes

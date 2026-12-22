@@ -22,7 +22,7 @@
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.2.0",
-    "@types/node": "^22.14.0",
+    "@types/node": "^26.6.12",
     "@vitejs/plugin-react": "^5.0.0",
     "tailwindcss": "^4.2.0",
     "typescript": "~5.8.2",
